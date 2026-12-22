@@ -44,6 +44,14 @@ ln -s /usr/share/icons/default /home/user/.local/share/icons/default
 
 ### Twilite (Dynamic Light/Dark Wallpaper Switcher)
 
+This setup is being tested on Pop!_OS 26.04 LTS with COSMIC Epoch 1.12.0.
+
+Before building `awww`, install its system build dependencies on Pop!_OS/Ubuntu:
+```
+sudo apt update
+sudo apt install build-essential pkg-config liblz4-dev wayland-protocols libwayland-dev
+```
+
 1. Install `awww` from source because it is not available in the official Debian/Ubuntu repositories (including Pop!_OS):
 ```
 git clone https://codeberg.org/LGFae/awww.git
